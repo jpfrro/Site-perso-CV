@@ -86,13 +86,21 @@ details[open] .det{animation:fade .4s}
 .contact ul{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:8px;font-size:22px}
 .contact a{text-decoration:none;border-bottom:2px solid var(--red)}
 footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.cvbox{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:40px;align-items:start}
+.cvimg{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.28);transition:transform .25s}
+.cvimg:hover{transform:translateY(-4px)}
+.cvimg img{display:block;width:100%;height:auto}
+.cvside{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.cvside p{margin:0 0 6px;color:var(--mute)}
+.contact li strong{font-weight:500;color:var(--mute);margin-right:6px}
+@media (max-width:760px){.cvbox{grid-template-columns:1fr}}
 @media (max-width:640px){nav ul{gap:16px}.tl li{padding-right:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><b>Jean-Philippe Ferrero</b>
-<ul><li><a href="#parcours">Parcours</a></li><li><a href="#projets">Projets</a></li><li><a href="#competences">Compétences</a></li><li><a href="#demain">Et demain ?</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<ul><li><a href="#parcours">Parcours</a></li><li><a href="#projets">Projets</a></li><li><a href="#competences">Compétences</a></li><li><a href="#cv">CV</a></li><li><a href="#demain">Et demain ?</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
 <header class="hero">
 <canvas id="net" aria-hidden="true"></canvas>
@@ -105,7 +113,7 @@ footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid
 
 <section id="parcours"><div class="wrap">
 <h2>Parcours</h2>
-<p class="lead">Du bac STI2D à deux semestres Erasmus, un cursus tourné vers le numérique et la sécurité.</p>
+<p class="lead">Du bac STI2D en passant par une école d'ingénieur et deux semestres Erasmus, un cursus tourné vers le numérique et la sécurité.</p>
 <ol class="tl">
 <li><div class="y">2020</div><h3>Lycée La Salle, Avignon</h3><p>Bac STI2D option SIN (Systèmes d’Information et Numérique), mention assez bien.</p></li>
 <li><div class="y">2023–2028</div><h3>ESAIP, Aix</h3><p>Formation d’ingénieur du numérique : big data, cybersécurité, IA, objets connectés.</p></li>
@@ -174,7 +182,18 @@ footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid
 <p class="lead">Ce que j’ai étudié et pratiqué, par domaine.</p>
 <div class="tabs" role="tablist" aria-label="Domaines de compétences"></div>
 <div id="chips" role="tabpanel" aria-live="polite"></div>
-<p class="soft"><strong>Transversales :</strong> travail en équipe, communication, ponctualité, gestion du temps et des priorités, éthique professionnelle. <br><strong>Langues :</strong> anglais (C1), espagnol.</p>
+<p class="soft"><strong>Transversales :</strong> travail en équipe, communication, ponctualité, gestion du temps et des priorités, éthique professionnelle.<br><strong>Langues :</strong> anglais (C1), espagnol.</p>
+</div></section>
+
+<section id="cv"><div class="wrap">
+<h2>Curriculum vitae</h2>
+<p class="lead">Mon parcours, mes compétences et mes projets sur une page. Je recherche un contrat de professionnalisation d’un an à partir d’octobre 2027.</p>
+<div class="cvbox">
+<a class="cvimg" href="cv-apercu.png" target="_blank" rel="noopener" aria-label="Ouvrir l’aperçu du CV en grand"><img src="cv-apercu.png" alt="Aperçu du CV de Jean-Philippe Ferrero" loading="lazy"></a>
+<div class="cvside"><p>Format PDF, une page.</p>
+<a class="btn main" href="CV_2026_FERRERO.pdf" download="CV_Jean-Philippe_Ferrero.pdf">Télécharger le CV</a>
+<a class="btn" href="CV_2026_FERRERO.pdf" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a></div>
+</div>
 </div></section>
 
 <section id="demain"><div class="wrap">
@@ -188,12 +207,9 @@ footer{padding:28px 0 40px;color:var(--mute);font-size:14px;border-top:1px solid
 <section id="contact" class="contact"><div class="wrap">
 <h2>Travaillons ensemble</h2>
 <ul>
-    <strong>École :</strong>
-<li><a href="mailto:jferrero.ing2028@esaip.org">jferrero.ing2028@esaip.org</a></li>
-    <strong>Perso :</strong>
-<li><a href="mailto:jferrero.ing2028@esaip.org">jphilippe2605@gmail.com</a></li>
-    <strong>Tel :</strong>
-<li><a href="tel:+33651810165">06 51 81 01 65</a></li>
+<li><strong>École :</strong> <a href="mailto:jferrero.ing2028@esaip.org">jferrero.ing2028@esaip.org</a></li>
+<li><strong>Perso :</strong> <a href="mailto:jphilippe2605@gmail.com">jphilippe2605@gmail.com</a></li>
+<li><strong>Tel :</strong> <a href="tel:+33651810165">06 51 81 01 65</a></li>
 <li><a href="https://www.linkedin.com/in/jean-philippe-ferrero/" target="_blank" rel="noopener">LinkedIn</a></li>
 </ul></div></section>
 <footer><div class="wrap">© 2026 Jean-Philippe Ferrero</div></footer>
